@@ -133,34 +133,29 @@ Contact the Shadow Team:
 
 ## 👑 Contributors
 
-Special thanks to everyone contributing to this project.
+---
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/deveni0">
-        <img src="https://github.com/deveni0.png" width="80px;" alt="VA"/>
-        <br/>
-        <sub><b>VA</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/MohamedVex">
-        <img src="https://github.com/MohamedVex.png" width="80px;" alt="MohamedVex"/>
-        <br/>
-        <sub><b>MohamedVex</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/da7oam0">
-        <img src="https://github.com/da7oam0.png" width="80px;" alt="Da7oam"/>
-        <br/>
-        <sub><b>Da7oam</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+## 👑 Developer & Creator
 
+<div align="center">
+
+<a href="https://github.com/shadow86543">
+  <img src="https://github.com/shadow86543.png" width="120" style="border-radius:50%;" alt="Shadow"/>
+</a>
+
+### **SHADOW 🌑**
+
+[@shadow86543](https://github.com/shadow86543)
+
+**Founder & Lead Developer of SHADOW BOT**
+
+*The One Behind The Shadows.*
+
+---
+
+**🌑 SHADOW MONARCH**
+
+</div>
 ---
 
 <div align="center">
