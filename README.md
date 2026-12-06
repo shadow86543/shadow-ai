@@ -131,10 +131,6 @@ Contact the Shadow Team:
 
 ---
 
-## 👑 Contributors
-
----
-
 ## 👑 Developer & Creator
 
 <div align="center">
