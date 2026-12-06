@@ -1,152 +1,55 @@
 <div align="center">
 
-# Shadow Bot 🌑
+# 🌑 SHADOW BOT ˹🌑˼︎
 
-<img src="https://raw.githubusercontent.com/MohamedVex/Lora-Upload1/main/uploads/1794253862863.jpg" alt="Shadow Bot - Cid Kagenou" width="400"/>
+<img src="https://preview.redd.it/hwyb-cid-kagenou-from-the-eminence-in-shadow-v0-fjcxjwviejfc1.jpeg?auto=webp&s=312a79b1743206dd41b0361d1c0a4f552466e9bb" alt="Shadow - Cid Kagenou" width="420"/>
 
-**A fast, feature-rich WhatsApp bot inspired by Cid Kagenou (Shadow) and powered by the MeowSab framework.**
+> *"في النور أبدو كشخصية عادية في الخلفية... وفي الظل أتحكم بكل شيء."*
 
-[![GitHub](https://img.shields.io/badge/GitHub-Source-black?style=flat-square&logo=github)](https://github.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Owner-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201288165410)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Channel-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb3UUKz3QxS3bgWmTc3x)
+[![WhatsApp](https://img.shields.io/badge/Shadow-Owner-111111?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201288165410)
+[![Channel](https://img.shields.io/badge/Shadow-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb3UUKz3QxS3bgWmTc3x)
+[![GitHub](https://img.shields.io/badge/Shadow-GitHub-222222?style=for-the-badge&logo=github)](https://github.com)
 
-[Overview](#-overview) · [Features](#-features) · [Installation](#-installation) · [Hosting](#-hosting) · [Support](#-support)
+**[الفكرة](#الفكرة) • [الترسانة](#الترسانة) • [التشغيل](#التشغيل) • [الاستضافة](#الاستضافة) • [القيادة](#القيادة)**
 
 </div>
 
 ---
 
-## 📌 Overview
+## 🌑 الفكرة
 
-**Shadow** is a lightweight yet powerful WhatsApp bot inspired by **Cid Kagenou** (*The Eminence in Shadow*) and built on the **MeowSab** framework. It delivers high performance with a clean architecture, making it easy to deploy, modify, and scale — perfect for both beginners and advanced developers.
+**Shadow** مش مجرد بوت واتساب عادي — ده كيان شغال من الظل مستوحى من هيبة **سيد كاغينو** وروح **حديقة الظل**. مصمم ليكون سريع، ثابت، وسهل التعديل والتطوير سواء شغال من هاتفك أو من سيرفر.
 
 ---
 
-## ✨ Features
+## ⚡ الترسانة
 
-| Category | Description |
+| القسم | اللي بيقدمه |
 | :--- | :--- |
-| 🎭 **Reactions** | 60+ reaction GIFs (kiss, hug, slap, pat, etc.) |
-| 🖼️ **Matching PP** | Random boy & girl matching profile pictures |
-| 🤖 **AI Integration** | Smart AI chat, image generation, and intelligent responses |
-| 🔘 **Buttons** | Full support for interactive Buttons V2 & V3 |
-| 👋 **Welcome System** | Auto welcome & goodbye messages with group metadata |
-| 🚫 **Moderation** | Ban / Unban users with a single command |
-| 🏷️ **Nicknames** | Assign, view, and remove custom nicknames |
-| ⚙️ **Group Settings** | Anti-link, Admin-only, Owner-only, and Welcome toggles |
-| 🛡️ **Protection** | Auto-delete links & block banned users |
-| 📥 **Downloaders** | Fetch media from YouTube, TikTok, Instagram & more |
-| 🎨 **Logos & Design** | Built-in logo maker and image editing tools |
-| 🎮 **Games & Fun** | Interactive games and entertainment commands |
-| 🔍 **Search Engine** | Fast search for images, info, and content |
-| ⚡ **Performance** | Blazing fast response with minimal resource usage |
+| 🧠 **الذكاء الاصطناعي** | دردشة ذكية، توليد صور، وردود سريعة حسب السياق |
+| 🛡️ **السيطرة والحماية** | طرد، حظر وفك حظر، منع الروابط، وحماية الجروبات |
+| 🎭 **الميديا والريأكشن** | أكثر من 60 تفاعل مصور، صور ماتشينج، وصناعة لوجوهات |
+| 📥 **التحميل السريع** | سحب المقاطع والملفات من المنصات المختلفة بسرعة عالية |
+| 🎮 **الترفيه والألعاب** | ألعاب جماعية وتفاعلية تدي الجروب جو مختلف |
+| ⚙️ **إدارة الألقاب والإعدادات** | تحكم كامل في صلاحيات المشرفين، الألقاب، والترحيب |
 
 ---
 
-## 🚀 Installation
+## 🚀 التشغيل
 
-### 🖥️ Termux (Android)
+### 📱 تيرمكس (Termux)
 
 ```bash
 termux-setup-storage
 pkg update -y && pkg upgrade -y
 pkg install git nodejs ffmpeg -y
-git clone [https://github.com/deveni0/Reze-Ai.git](https://github.com/deveni0/Reze-Ai.git)
-cd Reze-Ai
+git clone [https://github.com/YOUR_USERNAME/Shadow-Bot.git](https://github.com/YOUR_USERNAME/Shadow-Bot.git)
+cd Shadow-Bot
 npm install --cpu=wasm32 sharp && npm install @img/sharp-wasm32
 npm install
 npm start
 sudo apt update && sudo apt install -y git nodejs npm ffmpeg
-git clone [https://github.com/deveni0/Reze-Ai.git](https://github.com/deveni0/Reze-Ai.git)
-cd Reze-Ai
+git clone [https://github.com/YOUR_USERNAME/Shadow-Bot.git](https://github.com/YOUR_USERNAME/Shadow-Bot.git)
+cd Shadow-Bot
 npm install
 npm start
-🌐 Hosting
-<table align="center" width="100%">
-<tr>
-<td align="center" width="33%" valign="top">
-<a href="https://cavirox.com">
-<b style="font-size: 24px;">☁️ Cavirox Hosting</b>
-</a>
-
-
-
-<code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Premium Bot Hosting</code>
-
-
-
-
-<a href="https://cavirox.com"><img src="https://img.shields.io/badge/Website-FF6B00?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-
-
-<a href="https://wa.me/201023727053"><img src="https://img.shields.io/badge/Support-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-</td>
-<td align="center" width="33%" valign="top">
-<a href="https://katabump.com">
-<b style="font-size: 24px;">⚡ Katabump</b>
-</a>
-
-
-
-<code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Free Node.js Hosting</code>
-
-
-
-
-<a href="https://katabump.com"><img src="https://img.shields.io/badge/Website-5865F2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-
-
-<a href="https://discord.gg/katabump"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-</td>
-<td align="center" width="33%" valign="top">
-<a href="https://bot-hosting.net">
-<b style="font-size: 24px;">🚀 Bot Hosting</b>
-</a>
-
-
-
-<code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Free & Premium Bot Hosting</code>
-
-
-
-
-<a href="https://bot-hosting.net"><img src="https://img.shields.io/badge/Website-00A8FF?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-
-
-<a href="https://discord.gg/bothosting"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
-</td>
-</tr>
-</table>
-🛠️ Support
-For questions, support, or collaboration, feel free to contact the developer:
-Owner1: 01288165410
-Owner2: 01044209531
-Owner3: 01044305637
-Channel WhatsApp: Channel WhatsApp
-🙌 Contributors
-Thanks to the following awesome contributors who help improve this project 💖
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/deveni0">
-<img src="https://github.com/deveni0.png" width="80px;" style="border-radius:50%;" alt="Developer"/>
-<br />
-<sub><b>VA</b></sub>
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/MohamedVex">
-<img src="https://github.com/MohamedVex.png" width="80px;" style="border-radius:50%;" alt="Contributor"/>
-<br />
-<sub><b>MohamedVex</b></sub>
-</a>
-</td>
-<td align="center">
-<a href="https://github.com/da7oam0">
-<img src="https://github.com/da7oam0.png" width="80px;" style="border-radius:50%;" alt="Contributor"/>
-<br />
-<sub><b>Da7oam</b></sub>
-</a>
-</td>
-</tr>
-</table>
