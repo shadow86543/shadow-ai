@@ -48,8 +48,11 @@ cd Shadow-Bot
 npm install --cpu=wasm32 sharp && npm install @img/sharp-wasm32
 npm install
 npm start
+___
 
 ###سيرفر / لينكس (VPS / Linux)
+
+```bash
 sudo apt update && sudo apt install -y git nodejs npm ffmpeg
 git clone [https://github.com/YOUR_USERNAME/Shadow-Bot.git](https://github.com/YOUR_USERNAME/Shadow-Bot.git)
 cd Shadow-Bot
