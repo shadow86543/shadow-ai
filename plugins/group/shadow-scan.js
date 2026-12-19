@@ -1,7 +1,12 @@
 
 const handler = async (m, { conn, command }) => {
   try {
-    if (!m.isGroup) return m.reply("⚠️ الأمر ده للجروبات فقط.");
+    if (!m.isGroup) {
+      return m.reply("⚠️ الأمر ده للجروبات فقط.");
+    }
+
+    const cmd = String(command || "").replace(/^[.!#]/, "").trim()
+      || String(m.text || "").trim().split(/\s+/)[0].replace(/^[.!#]/, "");
 
     const metadata = await conn.groupMetadata(m.chat);
     const participants = metadata.participants || [];
@@ -14,72 +19,57 @@ const handler = async (m, { conn, command }) => {
     const admins = members.filter(p => p.admin);
     const normal = members.filter(p => !p.admin);
 
-    if (command === "كشف") {
-      let text = `╭━━━〔 🌑 SHADOW 〕━━━╮
-│
-│  📱 إحصائيات أعضاء الجروب
-│
-│  👥 إجمالي الأعضاء: ${members.length}
-│  👑 المشرفين: ${admins.length}
-│  👤 الأعضاء: ${normal.length}
-│
+    if (cmd === "كشف") {
+      const text = `
+╭━━━〔 🌑 𝐒𝐇𝐀𝐃𝐎𝐖 〕━━━╮
+
+📱 إحصائيات أعضاء الجروب
+
+👥 إجمالي الأعضاء: ${members.length}
+
+👑 المشرفين: ${admins.length}
+👤 الأعضاء: ${normal.length}
+
 ╰━━━━━━━━━━━━━━━━╯
 
 > 𝑆hadow 🌑`;
 
-      return conn.sendMessage(m.chat, {
+      return await conn.sendMessage(m.chat, {
         text,
         mentions: members.map(p => p.jid)
       }, { quoted: m });
     }
 
-    if (command === "فحص") {
-      let business = [];
-      let failed = 0;
+    if (cmd === "فحص") {
+      const text = `
+╭━━━〔 🌑 𝐒𝐇𝐀𝐃𝐎𝐖 𝐒𝐂𝐀𝐍 〕━━━╮
 
-      for (const p of members) {
-        try {
-          if (typeof conn.getBusinessProfile !== "function") {
-            failed++;
-            continue;
-          }
+🔍 تقرير فحص الجروب
 
-          const profile = await conn.getBusinessProfile(p.jid);
+📱 إجمالي الحسابات: ${members.length}
 
-          if (profile && Object.keys(profile).length) {
-            business.push(p.jid);
-          }
-        } catch {
-          failed++;
-        }
-      }
+👑 المشرفين: ${admins.length}
+👤 الأعضاء: ${normal.length}
 
-      const regular = members.length - business.length;
+🔵 حالة التوثيق:
+غير متاحة من بيانات الجروب.
 
-      const text = `╭━━━〔 🌑 SHADOW SCAN 〕━━━╮
-│
-│  🔍 تقرير فحص الجروب
-│
-│  📱 إجمالي الحسابات: ${members.length}
-│
-│  👤 حسابات عادية: ${regular}
-│  🏢 حسابات أعمال: ${business.length}
-│  🔵 حسابات موثقة: غير متاح
-│
-│  ⚠️ تعذر فحص: ${failed}
-│
+🏢 حسابات الأعمال:
+غير متاحة للفحص الجماعي.
+
 ╰━━━━━━━━━━━━━━━━╯
 
 > 𝑆hadow 🌑`;
 
-      return conn.sendMessage(m.chat, {
-        text,
-        mentions: [...business]
+      return await conn.sendMessage(m.chat, {
+        text
       }, { quoted: m });
     }
 
+    return m.reply("⚠️ استخدم .كشف أو .فحص");
+
   } catch (e) {
-    m.reply(`❌ حصل خطأ:\n${e.message}`);
+    return m.reply(`❌ حصل خطأ:\n${e.message}`);
   }
 };
 
